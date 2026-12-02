@@ -264,7 +264,7 @@ const en = {
       modelDescs: {
         editorial: "Off-white page, oversized navy headline, coral buttons, geometric accents.",
         authory: "Cover photo at the top, centred portrait, work laid out as a feed.",
-        corporate: "Navy hero, serif headline, calm and structured sections.",
+        corporate: "Navy hero, serif headline, calm and structured layout.",
         elegant: "Near-black page, serif headings, quiet gallery-style portrait.",
       },
     },
@@ -2102,7 +2102,7 @@ const tr: Dict = {
       modelDescs: {
         editorial: "Açık kırık beyaz sayfa, iri lacivert başlık, mercan düğmeler, geometrik vurgular.",
         authory: "Üstte kapak fotoğrafı, ortada portre, işler akış halinde.",
-        corporate: "Lacivert başlık alanı, serif başlık, sakin ve düzenli bölümler.",
+        corporate: "Lacivert başlık alanı, serif başlık, sakin ve düzenli yerleşim.",
         elegant: "Neredeyse siyah sayfa, serif başlıklar, galeri tarzı sade portre.",
       },
     },
